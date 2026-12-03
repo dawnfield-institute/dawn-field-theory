@@ -2544,6 +2544,8 @@ dawn-field-theory/
           2026-08-14_exp01_prereg.md
           2026-08-14_exp01_prereg_v2.md
           2026-08-14_refounding.md
+        scripts/
+          exp_01_refractory_hierarchy.py
       milestone17/
         README.md
         SYNTHESIS.md
