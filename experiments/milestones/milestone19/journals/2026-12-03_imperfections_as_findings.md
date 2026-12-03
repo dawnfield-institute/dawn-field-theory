@@ -60,6 +60,24 @@ any perturbation (max|ΔE| ≈ 0.043 after 50 ticks at 64×16). This is fixed in
 re-read against their recorded `pre_impulse_gap`. This belongs in `theory/corrections.md` when the
 M19 branch lands.
 
+## 6. Nothing in the engine prunes a genealogy for failing to project forward (added same day, Peter)
+
+The founding document §16.1: *an effect that is retained becomes a future cause, and its lineage
+continues; an effect that is erased does not, and its lineage ends. Erasure prunes. Retention
+propagates.* Peter's sharpening: **a genealogy that does not pass through a phase transition and inject
+into the future is pruned.** The programme parked this in Block F, as a graph-model question. It is
+operating, or failing to operate, in Block A's engine now.
+
+reality-engine's only erasure (`memory.py`) is `deactualization = η · M · max(γ_attractor − γ_local, 0) /
+γ_attractor`. That is a present-state rule. It erases memory where local disequilibrium has resolved,
+whether or not that memory ever became a cause of a later collapse or reinjection. Residue that never
+projects forward is kept. That fits every M-field result so far: M sits at or below the white-noise
+correlation floor (accumulated unpruned residue), its shape freezes early (nothing is removed, so
+nothing changes), order sediments without geometry, and M ignores the refractory. The one place geometry
+appeared is the inverted dial: harder erasure, the nearest thing the engine has to pruning, left a
+skeleton and streaks. **The noise may be unpruned genealogy.** To test it, give the engine a pruning rule
+keyed to future projection, with the erased memory returned to the ledger (reinjection), and look at M.
+
 ## What changes in the programme
 
 Blocks B, C and D run as **exploration**: renders, panels and sweeps, led by items 1–4, with no new
