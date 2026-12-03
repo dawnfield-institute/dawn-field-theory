@@ -2850,6 +2850,7 @@ dawn-field-theory/
           2026-12-03_blockA2_outcomes.md
           2026-12-03_blockA3_T3_addendum.md
           2026-12-03_exp03_present_sediments.md
+          2026-12-03_exp04_global_budget_refractory.md
           2026-12-03_imperfections_as_findings.md
         results/
           exp_00_instrument_floors_20261202_231050.json
@@ -2857,6 +2858,9 @@ dawn-field-theory/
           exp_01_matched_present_20261203_104415.json
           exp_02_hysteresis_20261203_84721.json
           exp_03_present_sediments_20261203_112449.json
+          exp_04_global_budget_refractory_20261203_174943.json
+          exp_04_global_budget_refractory_20261203_174943.png
+          exp_04b_history_field_geometry_20261203_175253.json
         scripts/
           .gitkeep
           exp_00_instrument_floors.py
@@ -2864,6 +2868,8 @@ dawn-field-theory/
           exp_01_matched_present.py
           exp_02_hysteresis.py
           exp_03_present_sediments.py
+          exp_04_global_budget_refractory.py
+          exp_04b_history_field_geometry.py
       milestone2/
         README.md
         meta.yaml
