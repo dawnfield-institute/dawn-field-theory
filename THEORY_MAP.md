@@ -150,7 +150,7 @@ what asserts it, what proves it, what measured it, where it was published.
 | The fold is physically reached by the corpus's own operators (Block D) | **falsified at measured sizes** (2026-09-03) | — | [M18 exp_09](experiments/milestones/milestone18/) (0 carriers / 173 objects: complete PAC trees d ≤ 8, 166 growth trees, 4 unicyclics; the H₂/H₃-type sectors carry no certificate — class without representative) | — |
 
 A dash under *Proved* means the result is measured, not derived — the distinction
-[`formal/`](formal/README.md) exists to keep. **Open** carries a standing kill-sentence:
+[`formal/`](formal/README.md) exists to keep. **Open** carries a standing failure condition:
 *if holonomy is dynamically inert, it is mathematics, not physics.* M18's open rows carry
 theirs: *if E₈-derived spectra do not split into two φ-scaled families and the golden form adds
 no separating power at the orbit boundary, φ is not structural in this corpus* — status
@@ -192,7 +192,7 @@ Real programs that do not continue the M14 -> M15 chain.
 
 | | Thesis | Score | Key results |
 |---|---|---|---|
-| **R** [Radiation as ledger severance](experiments/sidecars/milestone-r/) | Radiation is PAC ledger severance | **65/120** | Geiger-Nuttall shown to be a universality theorem; graph Green's function reproduces the hydrogen spectrum to 0.68%; energy scale fixed by alpha(d)^2 m_mediator; **exp_28 (2026-09-05, 0/4): the all-edges overstress trigger, run dynamically on reality-engine's v4 substrate, fires at the extrema of the entropy field — the collapse cores — and removes structure at the onset (T2 −2.6 σ at proxy τ = 20; a null at n = 4000 where half is removed; never above a random subset); C4.1 option 3 closed**; **exp_29 (2026-09-06, 3/4 at both sizes): a PAC ledger on particles makes the substrate bound and conserving and the web survives (4.8–5.7 σ over the unbounded engine); against gravity alone the registered κ = 0.5 arm fails the 2 σ bar (0.2 σ proxy, 1.1 σ at n = 4000) — kill fired; post hoc at n = 4000, κ = 1 beats gravity 3/3 at 2.8 σ; the ledger stays, R1b registers κ = 1 on fresh seeds** |
+| **R** [Radiation as ledger severance](experiments/sidecars/milestone-r/) | Radiation is PAC ledger severance | **65/120** | Geiger-Nuttall shown to be a universality theorem; graph Green's function reproduces the hydrogen spectrum to 0.68%; energy scale fixed by alpha(d)^2 m_mediator; **exp_28 (2026-09-05, 0/4): the all-edges overstress trigger, run dynamically on reality-engine's v4 substrate, fires at the extrema of the entropy field — the collapse cores — and removes structure at the onset (T2 −2.6 σ at proxy τ = 20; a null at n = 4000 where half is removed; never above a random subset); C4.1 option 3 closed**; **exp_29 (2026-09-06, 3/4 at both sizes): a PAC ledger on particles makes the substrate bound and conserving and the web survives (4.8–5.7 σ over the unbounded engine); against gravity alone the registered κ = 0.5 arm fails the 2 σ bar (0.2 σ proxy, 1.1 σ at n = 4000) — failure condition met; post hoc at n = 4000, κ = 1 beats gravity 3/3 at 2.8 σ; the ledger stays, R1b registers κ = 1 on fresh seeds** |
 | **Midnight** [Observational contact](experiments/sidecars/midnight/) | Take DFT to observational data | **22/32** | Phase-rate primitive; PAC/SEC separation in SDSS; source of the invariant-registration rule |
 
 ---

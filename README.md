@@ -75,7 +75,7 @@ And three results that are **proven** rather than measured:
 
 Kept in the open, because a framework that only advertises its wins cannot be checked.
 
-- **Holonomy may be dynamically inert.** M15 Phase 2 carries a standing kill-sentence: if
+- **Holonomy may be dynamically inert.** M15 Phase 2 carries a standing failure condition: if
   it is, the milestone caps at a reclassification and is mathematics, not physics.
 - **The coherence limit is not universal** — tested, 0/4, and recorded as falsified.
 - **No isomorphism-invariant positive-definite metric on ADE exists.** A proven

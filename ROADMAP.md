@@ -18,7 +18,7 @@ Per-experiment status is generated in
 
 Phase 1 closed 2026-06-12. The affine holonomy is proven in closed form: θ(m) = m·θ_T(m),
 **C₆ = −I as a theorem** (θ(6) = π exactly), cos θ(C₄) = −7/9 from first principles, and
-the large-rank limit exactly 8/3 — which killed the `e` candidate by derivation before
+the large-rank limit exactly 8/3 — which ruled out the `e` candidate by derivation before
 measurement could flatter it.
 
 Then 2026-07-17 solved the general-k limit: **the connection generator is the
@@ -38,7 +38,7 @@ Phase 2 asks the only question that decides whether this is physics:
 - **(b) The field-equation hunt** — does cascade ledger density *source* holonomy, and is
   the coupling φ-structured? Candidate substrate: the ADE-coupled cascade.
 
-> **Standing kill-sentence.** *If holonomy is dynamically inert, it is mathematics, not
+> **Standing failure condition.** *If holonomy is dynamically inert, it is mathematics, not
 > physics, and M15 caps at a reclassification.* Phase 2 exists to answer exactly this.
 
 **Nearest registrable target:** Ξ = 1 + π/55 derived as a ratio of momentum-operator
@@ -60,10 +60,10 @@ The layers are now kept apart: **mathematics** (Phases 3–6, closed to rigidity
 (Blocks B and D, Phases 7–7c — the fold's branch is dynamically visible, exp_18 47/47), and
 **instruments** (the exact census and certificate machinery in the milestone's `core/`).
 
-> **Standing kill-sentence.** *If E₈-derived spectra do not split into two φ-scaled families
+> **Standing failure condition.** *If E₈-derived spectra do not split into two φ-scaled families
 > (Block B), and the indefinite golden form adds no separating power at the orbit boundary
-> (Block C), then φ is not structural in this corpus and this milestone dies.* Clause C met,
-> clause B not: wounded, not dead. Block D can neither kill nor rescue it.
+> (Block C), then φ is not structural in this corpus.* Clause C met, clause B not: a partial
+> failure that points at Block B. Block D bears on neither clause.
 
 **Block D ran 2026-09-03** (sealed `0130ebe0`; `experiments/milestones/milestone18/journals/2026-09-03_exp09_outcomes.md`):
 the fold *certificate* (tr(R·D) = 2/√5 on the Bezout reflection), evaluated on the corpus's own
@@ -94,7 +94,7 @@ nothing — and added the ledger: a per-particle potential budget paying for ent
 the pair-energy price, the total `KE + U + E_SEC + ΣP` conserved. The substrate is then bound
 (KE/|U| ≈ 0.5) and a web survives at both sizes, 4.8–5.7 σ over the unbounded engine — but the
 registered κ = 0.5 arm fails the 2 σ bar against gravity alone (0.2 σ on the proxy, 1.1 σ at
-n = 4000), and the kill fired as registered: the mapping is retired as the object that holds
+n = 4000), and the failure condition was met as registered: the mapping is retired as the object that holds
 structure beyond gravity at κ = 0.5 with the proxy deciding; the ledger stays as an instrument.
 Unscored, post hoc: at n = 4000, κ = 1 holds more web than gravity alone in every seed (2.8 σ)
 and κ = 2 less; on the proxy, whose pressure range exceeds half its box, the engine never adds.
@@ -214,7 +214,7 @@ Carried honestly. Each is a soft spot in otherwise settled work.
 | M10 | φ^(−1/N) at N = 8 still 3.3% off — finite-size correction underived |
 | M13.5 | Coherence limit is **not** universal (exp_15, 0/4) — geometric, not Fibonacci-arithmetic |
 | M13.5 | PSD degeneracy proven **fundamental** (exp_16, 0/4) — no isomorphism-invariant metric can fix it |
-| M18 | Rigidity unproved (47/47 at n = 20); a third strict species (asymmetric) unidentified; Block D reach retired at measured sizes (0/173, 2026-09-03); the clean regime's third kernel class; the branch profile's null; the exact denominator of the reflection polynomial (polynomial integrality killed 2026-09-02 at n = 20 — three parents with den(5·b) = 3; the bound by the diagram resultant is proved, equality open) — [`formal/conjectures/m18_open.md`](formal/conjectures/m18_open.md) |
+| M18 | Rigidity unproved (47/47 at n = 20); a third strict species (asymmetric) unidentified; Block D reach retired at measured sizes (0/173, 2026-09-03); the clean regime's third kernel class; the branch profile's null; the exact denominator of the reflection polynomial (polynomial integrality ruled out 2026-09-02 at n = 20 — three parents with den(5·b) = 3; the bound by the diagram resultant is proved, equality open) — [`formal/conjectures/m18_open.md`](formal/conjectures/m18_open.md) |
 | prime_gap_ledger | Founded 2026-09-07 (exp_01 sealed `9213386c`, 0/3 by its rules). Recorded: the window's consecutive-residue bias depends on the sieve depth alone and equals the primorial loop's exact bias; at the primes the loop over-predicts by a scale-free residual ε(u) ≈ 0.0095 at u = 2 (10⁶–10⁹). **Round 2 (exp_02, seal ae67f522) 3/4:** the delta is the position of the read — the residual is a scale-free function of the arc's depth, is one tenth of Buchstab's measured density deficit with the sign, and changes sign where ω(u) > e^{−γ} (CONFIRM ×3; the proportionality INCONCLUSIVE by a clause conflict). **Round 3 (exp_03, seal ff63f8d5) 2/2:** the shell modulation was the uniform loop's own depth profile; the primes' arc is the loop read at the density-matched depth y^{1/ratio} (Buchstab's ratio), and the departure ρ from that read is zero to ±0.001 at 10⁹–10¹⁰ at every modulus and through the flip — the delta is the position, and nothing else. Open (not opened): the depth-shift law at moduli with a prime factor above y; a closed form for the loop's β_q(y); the lattice shape metric — [`experiments/studies/prime_gap_ledger/`](experiments/studies/prime_gap_ledger/) |
 
 The M13.5 entries are not defects to repair. M15 reclassifies them: class-level content

@@ -1,12 +1,49 @@
 ---
 name: dft-experiment
-description: Create or modify an experiment in dawn-field-theory so it passes the structure validator and records results honestly. Use when adding an experiment, adding scripts or results to one, writing a journal entry, or pre-registering a claim before running it.
+description: Create or modify an experiment in dawn-field-theory so it starts from what the corpus already ran, passes the structure validator, and records results honestly. Use when planning a test or exploration, adding an experiment, adding scripts or results to one, writing a journal entry, or pre-registering a claim before running it.
 ---
 
 # Working on a dawn-field-theory experiment
 
 `STANDARDS.md` is canonical; this is the operational subset plus the traps that have
 actually cost time here.
+
+## Before anything: corpus first (STANDARDS §2.0)
+
+**Do not design a test until you know what already ran.** Search, in this order:
+
+```text
+lore_search("<the question>")                        # graph: experiments, milestones, pillars
+grep -i "<topic>" experiments/EXPERIMENTS.md         # every experiment, generated index
+grep -i "<topic>" THEORY_MAP.md theory/corrections.md
+```
+
+and read the pillar that governs the question's *shape*: PAC (conservation), SEC (local
+collapse), RBF (geometry), MED (bounded emergence: depth ≤ 2 in 2D planes, 3 dimensionally;
+emergent structure converges, it does not deepen without bound).
+
+Then write a short preamble at the top of the round's first journal:
+
+- **What exists**: the runs and derivations that touch this question, by path.
+- **What they established**, including their failures, which are usually the more informative part.
+- **The expected shape**: what the pillars say a correct result looks like.
+- **The gap**: the one thing this round adds. If an earlier run is too weak, the round
+  *hardens that run* instead of starting fresh.
+- **Local or global**: which side the mechanism sits on. A local mechanism with no global
+  ledger is expected to run away or flatten. That is a reading, not a refutation.
+
+*Earned by* M16 exp_01 (run 2026-12-03 as M19 Block A3). It registered "≥ 3 levels and
+growing", which MED's bounded depth already contradicts, and tested a purely local
+refractory with no global term. The refractory saturated everywhere, and the outcome was
+written up as a failure of the idea. Both answers were already in the corpus.
+
+## Mode: exploring or predicting
+
+**Default to exploring.** Panels, sweeps, renders; no thresholds and no scores. Write
+outcomes as maps: what the system showed, how it fits the previous rounds, what it
+suggests next. A formal prediction is a milestone you build into once the room is mapped
+(STANDARDS §2.7.8), not the purpose of every round. Failures are registered and kept;
+they are where this programme learns the most. Never describe one as the end of a line.
 
 ## Where experiments live
 
@@ -65,9 +102,10 @@ process working. Never tune a test to pass.
 A failed experiment is a result. Record it; `theory/corrections.md` is a first-class
 artifact.
 
-## Pre-registration (STANDARDS §2.7)
+## Pre-registration (STANDARDS §2.7), only when the round is confirmatory
 
-Before running: commit hypothesis, quantified thresholds, and the falsification condition.
+When a round is deliberately confirmatory, before running: commit hypothesis, quantified
+thresholds, and the failure condition, with the next move it names.
 Commit outcomes separately, citing the registration hash. **Thresholds are never relaxed
 after seeing results.**
 

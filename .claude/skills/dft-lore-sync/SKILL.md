@@ -9,7 +9,9 @@ After any change that moves, renames, adds or removes experiments or documents, 
 affected Lore nodes **in the same piece of work**. Vault drift is the top source of stale
 documentation, and a stale graph is worse than no graph because Bert answers from it.
 
-Search the graph *before* starting a topic, too: `lore_search(query, grade?)`. Trust grades:
+Search the graph *before* starting a topic, too: `lore_search(query, grade?)`. This is step 1 of
+the corpus-first preamble (STANDARDS §2.0, the `dft-experiment` skill): find what already ran before
+designing anything. Trust grades:
 `curated`/`source` are authoritative, `reference` is useful but flagged for rebuild (the
 physics lives here), `legacy` is GRIM-era history.
 

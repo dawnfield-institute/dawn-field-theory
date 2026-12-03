@@ -117,7 +117,7 @@ different experiment counts. Authoritative sources:
 
 Shape as of 2026-08: **75 experiments** — 50 live (15 milestones, 2 sidecars, 33 studies)
 and 25 archived across Eras 1–2. Milestones 1–14 complete; **M15 Phase 1 closed**, Phase 2
-open on the field-equation hunt with a standing kill-sentence. Sidecars: **Milestone R**
+open on the field-equation hunt with a standing failure condition. Sidecars: **Milestone R**
 (radiation as ledger severance, 60/112) and **Midnight** (observational contact, 22/32).
 
 ### Working here

@@ -60,8 +60,8 @@ it, and now runs as working machinery rather than aspiration:
 * **Pre-registration.** Hypothesis, quantified thresholds and falsification conditions are
   committed before the run; outcomes are committed separately, citing the registration
   hash. A prediction that could not have failed was never a prediction.
-* **Kill-sentences.** A milestone states in advance the condition under which it fails.
-  Milestone 15 carries one now: *if holonomy is dynamically inert, it is mathematics, not
+* **Registered failure conditions.** A milestone states in advance the condition under which its
+  claim fails, and what that failure would teach. Milestone 15 carries one now: *if holonomy is dynamically inert, it is mathematics, not
   physics.*
 * **Invariant registration.** Register relations, never absolute coordinates. Registered
   relations survive; registered coordinates die.
