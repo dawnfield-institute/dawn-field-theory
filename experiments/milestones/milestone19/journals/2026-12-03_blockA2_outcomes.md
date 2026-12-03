@@ -39,7 +39,7 @@ Spearman ρ(C_M(4000), |H|) = 0.29, 95% CI [−0.14, 0.61]; the bar was a CI low
 | deactualization 0.025 | 0.927–0.933 | 1.39 × 10⁻⁴ |
 | deactualization 2.5 | 0.964–0.970 | 1.43 × 10⁻⁴ |
 
-**This is a bearing, not a kill.** The engine's memory is nearly frozen at every setting it
+**This is a bearing.** The engine's memory is nearly frozen at every setting it
 supports (§0 of the registration), so the retention range available to the dial is narrow (C_M
 0.93–0.97). Over that range H does not move. Two readings, not yet separated:
 
@@ -58,4 +58,4 @@ directly, without needing a retention dial the engine does not have. Registered 
 The thread model's hysteresis prediction (founding document P2) is **confirmed** in the engine
 as it stands: the engine does not retrace, by a large margin over noise, consistently in sign.
 The claim that the size of the loop is set by how long memory persists is **not** supported over
-the range this engine allows. The kill sentence (T4) did not fire.
+the range this engine allows. The registered failure condition (on T4) was not met.

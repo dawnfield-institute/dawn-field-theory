@@ -74,4 +74,5 @@ files:
 - README.md
 child_directories:
 - journals
+- results
 - scripts

@@ -6,7 +6,7 @@
 dft `9755fd58`, torch 2.13.0. 128×32, histories 1–5 settled at T = 2000, all 20 ordered pairs,
 10 paired noise seeds each, horizon K = 4000. Run as registered; no deviations.
 
-**A1 score: 2/3.** The kill sentence (T1) did not fire.
+**A1 score: 2/3.** The registered failure condition (on T1) was not met.
 
 | test | statistic at K | median | 95% CI | bar | |
 |---|---|---|---|---|---|

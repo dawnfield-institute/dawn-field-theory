@@ -1,7 +1,7 @@
 # Milestone 19: Structural Memory — the Thread Model
 
 **Status**: active (opened 2026-12-02)
-**Score**: 3/5 (A1 2/3, A2 1/2; sealed at `9755fd58`). A3 pending.
+**Score**: 3/5 (A1 2/3, A2 1/2; sealed at `9755fd58`). A3 is scored under M16 (exp_01: 1/4).
 **Founding document**: [`journals/2026-12-02_founding_document.md`](journals/2026-12-02_founding_document.md) (Peter Groom, filed verbatim)
 
 ---
@@ -82,7 +82,7 @@ history. This is fixed: engines given a seed own their generator.
 |---|---|---|---|
 | A1 | A | Matched (E, I, T, P) with M from different histories gives futures that diverge beyond the seed-noise baseline | **2/3** (T1, T3 pass; T2 fail): [outcomes](journals/2026-12-03_blockA1_outcomes.md) |
 | A2 | A | Up/down control sweeps do not retrace; loop area is ordered by retention | **1/2** (T4 pass; T5 fail): [outcomes](journals/2026-12-03_blockA2_outcomes.md) |
-| A3 | A | M16 exp_01 as registered 2026-08-14 | registered (M16) |
+| A3 | A | M16 exp_01 as registered 2026-08-14 | **M16 1/4**: a local refractory with no global term runs away and saturates into uniformity; M's geometry is set by tick ~100. Points to a globally conserved refractory budget and to erasure: [outcomes](../milestone16/journals/2026-12-03_exp01_outcomes.md) |
 | H11 | F | Post-transition hubs come disproportionately from the pre-transition low-influence tail | to register |
 
 ## Dependencies
