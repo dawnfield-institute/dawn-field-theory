@@ -71,6 +71,7 @@ dawn-field-theory/
     20260907_133500_prime_gap_ledger_exp2.md
     20260907_173000_prime_gap_ledger_exp3.md
     20261203_000000_m19_structural_memory_opened.md
+    20261203_120000_m19_blockA1_A2_outcomes.md
     README.md
   .claude/
     skills/
@@ -2842,18 +2843,21 @@ dawn-field-theory/
           2026-12-03_blockA1_outcomes.md
           2026-12-03_blockA2_outcomes.md
           2026-12-03_blockA3_T3_addendum.md
+          2026-12-03_exp03_present_sediments.md
           2026-12-03_imperfections_as_findings.md
         results/
           exp_00_instrument_floors_20261202_231050.json
           exp_00b_sweep_floor_20261202_231542.json
           exp_01_matched_present_20261203_104415.json
           exp_02_hysteresis_20261203_84721.json
+          exp_03_present_sediments_20261203_112449.json
         scripts/
           .gitkeep
           exp_00_instrument_floors.py
           exp_00b_sweep_floor.py
           exp_01_matched_present.py
           exp_02_hysteresis.py
+          exp_03_present_sediments.py
       milestone2/
         README.md
         meta.yaml
