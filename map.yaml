@@ -2839,9 +2839,15 @@ dawn-field-theory/
         journals/
           2026-12-02_blockA_registration.md
           2026-12-02_founding_document.md
+          2026-12-03_blockA1_outcomes.md
+          2026-12-03_blockA2_outcomes.md
+          2026-12-03_blockA3_T3_addendum.md
+          2026-12-03_imperfections_as_findings.md
         results/
           exp_00_instrument_floors_20261202_231050.json
           exp_00b_sweep_floor_20261202_231542.json
+          exp_01_matched_present_20261203_104415.json
+          exp_02_hysteresis_20261203_84721.json
         scripts/
           .gitkeep
           exp_00_instrument_floors.py

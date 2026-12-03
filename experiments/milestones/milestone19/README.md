@@ -1,7 +1,7 @@
 # Milestone 19: Structural Memory — the Thread Model
 
 **Status**: active (opened 2026-12-02)
-**Score**: — (no bar registered yet; scored bars are sealed per block before they run)
+**Score**: 3/5 (A1 2/3, A2 1/2; sealed at `9755fd58`). A3 pending.
 **Founding document**: [`journals/2026-12-02_founding_document.md`](journals/2026-12-02_founding_document.md) (Peter Groom, filed verbatim)
 
 ---
@@ -80,8 +80,8 @@ history. This is fixed: engines given a seed own their generator.
 
 | id | block | prediction | status |
 |---|---|---|---|
-| A1 | A | Matched (E, I, T, P) with M from different histories gives futures that diverge beyond the seed-noise baseline, and the excess shrinks as forgetting speeds up | to register |
-| A2 | A | Up/down control sweeps do not retrace; loop area is ordered by retention | to register |
+| A1 | A | Matched (E, I, T, P) with M from different histories gives futures that diverge beyond the seed-noise baseline | **2/3** (T1, T3 pass; T2 fail): [outcomes](journals/2026-12-03_blockA1_outcomes.md) |
+| A2 | A | Up/down control sweeps do not retrace; loop area is ordered by retention | **1/2** (T4 pass; T5 fail): [outcomes](journals/2026-12-03_blockA2_outcomes.md) |
 | A3 | A | M16 exp_01 as registered 2026-08-14 | registered (M16) |
 | H11 | F | Post-transition hubs come disproportionately from the pre-transition low-influence tail | to register |
 
