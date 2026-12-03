@@ -10,24 +10,25 @@ The whole corpus at a glance. Per-experiment detail is in [`experiments/EXPERIME
 |---|---|---|
 | [`theory/`](theory/) | what is claimed — framework, constants, lexicon, corrections, essays | 16 |
 | [`formal/`](formal/) | why it holds — theorems, derivations, conjectures | 22 |
-| [`experiments/`](experiments/) | what was measured | 3045 |
+| [`experiments/`](experiments/) | what was measured | 3057 |
 | [`papers/`](papers/) | what was published | 1509 |
 | [`archive/`](archive/) | lineage, by era — terminal | 5121 |
 | [`tools/`](tools/) | generators and validators | 12 |
 
-Tracked files: **9812**
+Tracked files: **9825**
 
-**79 experiments** — 54 live, 25 archived. Plus 2 spikes, exempt from the experiment standard (STANDARDS.md §3).
+**80 experiments** — 55 live, 25 archived. Plus 2 spikes, exempt from the experiment standard (STANDARDS.md §3).
 
 ## On deck
 
-20 experiments being worked now.
+21 experiments being worked now.
 
 | Experiment | Kind | Title |
 |---|---|---|
 | [`milestone15`](experiments/milestones/milestone15/) | milestones | Milestone 15: The Representative Problem (DFT-Hodge Boundary) |
 | [`milestone16`](experiments/milestones/milestone16/) | milestones | Milestone 16: Relational Locality — How Neighbours Come to Cohere |
 | [`milestone18`](experiments/milestones/milestone18/) | milestones | Milestone 18: The Non-Crystallographic Completion |
+| [`milestone19`](experiments/milestones/milestone19/) | milestones | Milestone 19: Structural Memory — the Thread Model |
 | [`midnight`](experiments/sidecars/midnight/) | sidecars | Midnight: Observational Frontiers of Dawn Field Theory |
 | [`milestone-r`](experiments/sidecars/milestone-r/) | sidecars | Milestone R: Radiation as Ledger Severance |
 | [`ade_cascade`](experiments/studies/ade_cascade/) | studies | ADE Cascade: Re-founding Turbulence on Milestone Machinery |

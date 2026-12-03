@@ -1,0 +1,48 @@
+schema_version: '2.1'
+era: era4-milestone-stack-2026q2
+directory_name: milestone19
+name: milestone19
+title: 'Milestone 19: Structural Memory — the Thread Model'
+description: 'PAC/SEC is the thread, not the fabric: structure retained from earlier
+  collapses (unerased information, per Landauer) persists and becomes a boundary condition
+  on later collapse and reinjection. Memory, history and shape are one quantity. Tested
+  in every place the idea reaches: whether the reality engine''s own memory field
+  constrains its future (matched present / different past, hysteresis, M16 exp_01),
+  obfuscation layers under coarse-graining, whether reinjection closes the loop, the
+  invariant core across eras, multi-scope identity networks where influence follows
+  coherence, and selection and eras as byproducts of erasure. Founding document by
+  Peter Groom, 2026-12-02.
+
+  '
+status: active
+created: '2026-12-02'
+confidence: 0.3
+pillar: PAC
+hypothesis: Retained structure acts as a boundary condition on later collapse and
+  reinjection, so the dynamics are non-Markovian in the visible state, show hysteresis,
+  and build layered, scope-relative identity whose influence follows coherence rather
+  than size.
+falsification: Futures from matched visible state with different retained histories
+  do not diverge beyond seed noise at any retention the engine supports, and up/down
+  sweeps retrace — the fabric model holds at the tested scales, bounding how much
+  memory the framework carries.
+tags:
+- structural-memory
+- thread-model
+- landauer
+- hysteresis
+- multi-scope-identity
+- selection
+- eras
+related_experiments:
+- milestone16
+- milestone13
+- milestone14
+- landauer_erasure_structure
+files:
+- README.md
+child_directories:
+- core
+- journals
+- results
+- scripts
