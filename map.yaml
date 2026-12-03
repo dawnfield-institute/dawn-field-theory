@@ -2851,6 +2851,7 @@ dawn-field-theory/
           2026-12-03_blockA3_T3_addendum.md
           2026-12-03_exp03_present_sediments.md
           2026-12-03_exp04_global_budget_refractory.md
+          2026-12-03_exp05_pruning_by_productivity.md
           2026-12-03_imperfections_as_findings.md
         results/
           exp_00_instrument_floors_20261202_231050.json
@@ -2861,6 +2862,8 @@ dawn-field-theory/
           exp_04_global_budget_refractory_20261203_174943.json
           exp_04_global_budget_refractory_20261203_174943.png
           exp_04b_history_field_geometry_20261203_175253.json
+          exp_05_pruning_by_productivity_20261203_191550.json
+          exp_05_pruning_by_productivity_20261203_191550.png
         scripts/
           .gitkeep
           exp_00_instrument_floors.py
@@ -2870,6 +2873,7 @@ dawn-field-theory/
           exp_03_present_sediments.py
           exp_04_global_budget_refractory.py
           exp_04b_history_field_geometry.py
+          exp_05_pruning_by_productivity.py
       milestone2/
         README.md
         meta.yaml
