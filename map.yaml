@@ -70,6 +70,10 @@ dawn-field-theory/
     20260907_120500_prime_gap_ledger.md
     20260907_133500_prime_gap_ledger_exp2.md
     20260907_173000_prime_gap_ledger_exp3.md
+    20260914_171549_mr_exp30_ledger_r1b.md
+    20260914_195725_mr_exp31_paired_ledger.md
+    20260915_120804_mr_exp32_edge.md
+    20260916_133008_mr_exp32b_edge_rescored.md
     20260916_211558_mr_exp32c_kill_fired.md
     README.md
   .claude/
@@ -3578,6 +3582,14 @@ dawn-field-theory/
           2026-09-05_exp28_registration.md
           2026-09-06_exp29_outcomes.md
           2026-09-06_exp29_registration.md
+          2026-09-14_exp30_outcomes.md
+          2026-09-14_exp30_registration.md
+          2026-09-14_exp31_outcomes.md
+          2026-09-14_exp31_registration.md
+          2026-09-15_exp32_outcomes.md
+          2026-09-15_exp32_registration.md
+          2026-09-16_exp32b_outcomes.md
+          2026-09-16_exp32b_registration.md
           2026-09-16_exp32c_mechanism_map_EXPLORING.md
           2026-09-16_exp32c_outcomes.md
           2026-09-16_exp32c_registration.md
@@ -3629,6 +3641,17 @@ dawn-field-theory/
           exp_29_pac_ledger_20260906_180850.json
           exp_29_pac_ledger_grid_full_20260906_180850.json
           exp_29_pac_ledger_grid_proxy_20260906_174850.json
+          exp_30_ledger_r1b_20260914_171549.json
+          exp_30_ledger_r1b_grid_full_20260914_171516.json
+          exp_31_paired_ledger_20260914_195725.json
+          exp_31_paired_ledger_grid_full_20260914_195725.json
+          exp_32_edge_grid_double_20260915_120556.json
+          exp_32_edge_grid_fine_20260915_111854.json
+          exp_32_edge_grid_g_20260915_113317.json
+          exp_32b_edge_20260916_132717.json
+          exp_32b_edge_grid_double_20260916_132712.json
+          exp_32b_edge_grid_fine_20260916_132712.json
+          exp_32b_edge_grid_g_20260916_132712.json
           exp_32c_predict_20260916_211518.json
           exp_32c_predict_grid_fine_20260916_211517.json
         scripts/
@@ -3661,7 +3684,12 @@ dawn-field-theory/
           exp_27_bifractal_time_emergence.py
           exp_28_dynamical_severance.py
           exp_29_pac_ledger.py
+          exp_30_ledger_r1b.py
+          exp_31_paired_ledger.py
+          exp_32_edge.py
+          exp_32b_edge.py
           exp_32c_predict.py
+          resolution_probe.py
     spikes/
       RECURSIVE_FRACTAL_ARITHMETIC.md
       constant_number_fields/
