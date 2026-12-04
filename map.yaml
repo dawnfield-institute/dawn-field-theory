@@ -75,6 +75,8 @@ dawn-field-theory/
     20260915_120804_mr_exp32_edge.md
     20260916_133008_mr_exp32b_edge_rescored.md
     20260916_211558_mr_exp32c_kill_fired.md
+    20261203_000000_m19_structural_memory_opened.md
+    20261203_120000_m19_blockA1_A2_outcomes.md
     20261203_190000_corpus_first_methodology.md
     README.md
   .claude/
@@ -2548,6 +2550,12 @@ dawn-field-theory/
           2026-08-14_exp01_prereg.md
           2026-08-14_exp01_prereg_v2.md
           2026-08-14_refounding.md
+          2026-12-03_exp01_outcomes.md
+        results/
+          exp_01_refractory_hierarchy_20261203_172851.json
+          exp_01_refractory_hierarchy_20261203_172851.png
+        scripts/
+          exp_01_refractory_hierarchy.py
       milestone17/
         README.md
         SYNTHESIS.md
@@ -2836,6 +2844,42 @@ dawn-field-theory/
           explore_s1_resultant_square.py
           explore_s2_metallic_family.py
           explore_s3_third_species.py
+      milestone19/
+        README.md
+        meta.yaml
+        core/
+          .gitkeep
+        journals/
+          2026-12-02_blockA_registration.md
+          2026-12-02_founding_document.md
+          2026-12-03_blockA1_outcomes.md
+          2026-12-03_blockA2_outcomes.md
+          2026-12-03_blockA3_T3_addendum.md
+          2026-12-03_exp03_present_sediments.md
+          2026-12-03_exp04_global_budget_refractory.md
+          2026-12-03_exp05_pruning_by_productivity.md
+          2026-12-03_imperfections_as_findings.md
+        results/
+          exp_00_instrument_floors_20261202_231050.json
+          exp_00b_sweep_floor_20261202_231542.json
+          exp_01_matched_present_20261203_104415.json
+          exp_02_hysteresis_20261203_84721.json
+          exp_03_present_sediments_20261203_112449.json
+          exp_04_global_budget_refractory_20261203_174943.json
+          exp_04_global_budget_refractory_20261203_174943.png
+          exp_04b_history_field_geometry_20261203_175253.json
+          exp_05_pruning_by_productivity_20261203_191550.json
+          exp_05_pruning_by_productivity_20261203_191550.png
+        scripts/
+          .gitkeep
+          exp_00_instrument_floors.py
+          exp_00b_sweep_floor.py
+          exp_01_matched_present.py
+          exp_02_hysteresis.py
+          exp_03_present_sediments.py
+          exp_04_global_budget_refractory.py
+          exp_04b_history_field_geometry.py
+          exp_05_pruning_by_productivity.py
       milestone2/
         README.md
         meta.yaml

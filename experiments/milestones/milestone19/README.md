@@ -1,0 +1,105 @@
+# Milestone 19: Structural Memory — the Thread Model
+
+**Status**: active (opened 2026-12-02)
+**Score**: 3/5 (A1 2/3, A2 1/2; sealed at `9755fd58`). A3 is scored under M16 (exp_01: 1/4).
+**Founding document**: [`journals/2026-12-02_founding_document.md`](journals/2026-12-02_founding_document.md) (Peter Groom, filed verbatim)
+
+---
+
+## The claim
+
+> **PAC/SEC is the thread, not the fabric.** Structure produced by earlier collapses is not
+> erased with the step that made it. It persists and becomes a boundary condition on later
+> collapse and reinjection. The process acts on a medium it has already partly shaped, and its
+> outputs become its own constraints.
+
+Under Landauer, information that survives a cycle unerased is retained information about prior
+states, which is memory. Seen through time it is memory; seen through space it is shape. **Memory, history and
+shape are one quantity.** Collapse is two operations in one: it erases, and it inscribes.
+
+What follows from that, if it holds:
+
+- dynamics that are non-Markovian in the visible state, with hysteresis;
+- **obfuscation layers**: each round of structure coarse-grains the one below, so a collapse at
+  layer *n* never meets bare entropy;
+- identity that is **scope-relative** (a coherent tree is one node at the next scope up), with
+  influence that follows **coherence, not size**;
+- conservation read as **inherited bounds**: what looks like law is constraint laid down by a
+  primitive identity that no descendant can break and remain coherent;
+- **selection as a byproduct of erasure**: what is retained becomes a future cause, what is
+  erased ends its lineage;
+- **eras**: each era's dominant structure compresses, and its low-influence byproducts become the
+  foundations of the next.
+
+## Why this milestone, and how it relates to M16
+
+M16 diagnosed why the engine clumps but does not web. Its relation graph is close to complete and
+every relation is recomputed globally each tick, so "nothing ever becomes anyone's parent — and a
+hierarchy is precisely a persistent asymmetric relation." M19 is the positive programme for
+the same fact. If retained structure is what makes relations persistent and asymmetric, then
+history is the missing ingredient. M16 exp_01 (an accumulating local refractory) is one concrete
+instance, and it runs as **Block A3**, with its result recorded under M16.
+
+The engine already has a ledger-resident memory field. `reality-engine/src/v3/operators/memory.py`
+writes M from E−I disequilibrium, drains it from E and I, and lets it fade only below γ = 1/φ.
+`phi_cascade.py` carries a two-step Fibonacci history. M feeds back through RBF, gravity and
+fusion. So the thread model's "M as a partition of the ledger" is the engine's existing design,
+and the retention dial is DFT-native (`deactualization_rate`, the 1/φ gate) rather than a new
+free coupling. M19 asks whether the history the engine **already writes** constrains its future. It
+does not ask whether an inserted bias does, which would be true by construction.
+
+## The places
+
+Each block states its mode (STANDARDS §2.7.8: map before bit). A block gets a scored, sealed bar
+only where the outcome is not fixed by construction.
+
+| block | place | mode | instrument |
+|---|---|---|---|
+| **A** | **The engine remembers.** A1: matched present, different past (clone, swap in M from another history, compare futures with the seed-noise baseline). A2: hysteresis (up/down sweep, loop area against retention). A3: M16 exp_01. | predict | reality-engine `Engine.clone`, `harness.updown_sweep` |
+| **B** | **Obfuscation layers.** Effective entropy against coarse-graining depth L ∈ {1, 2, 3, 5, 8}: functional form, saturation depth, relation to PhiCascade's shelves. | explore | `structure.coarse_grain_stack` |
+| **C** | **Does the loop close?** Does entropy returned from M to potential (Landauer reinjection, deactualization) carry M's spatial imprint? MI against site-shuffled M. | explore → predict | `normalization.py` reinjection events |
+| **D** | **The invariant core.** Segment long runs into eras; which relations hold in every era (the part of the thread that never sediments) and which drift (inherited bounds)? | explore | `law_detector.conservation_scan` |
+| **E** | **Multi-scope identity.** Graph model: confluence when internal binding exceeds boundary binding (coherence via M13 identity-as-complement), referential injection, cross-scope edges. Coherence against size, load against internal coherence (one variable?), cross-scope cycles, emergent foundational nodes, lesions. Null: rich-get-richer without coherence. | explore → predict | `core/` (to build), M13 `identity_complement.py` |
+| **F** | **Selection and eras.** (Pruning by future projection, founding doc §16.1, also applies to Block A's engine now: see imperfections item 6.) Lineage on every structure. Does coherence predict survival with no selection rule? Do post-transition hubs come from the pre-transition low-influence tail (H11)? | predict | graph model + lineage |
+| **G** | **Theory of connection.** DFT as a common description of how structure forms and relates across fields, delivered as an engine of adapters. Conversation first: no code until scoped. | — | — |
+
+Block E reduces to Block A dynamics when there is one scope and no confluence. That reduction is required.
+
+## Instruments (reality-engine `feat/structural-memory-instruments`)
+
+`.spec/structural-memory-instruments.spec.md`: per-engine noise generator, `Engine.snapshot/
+restore/clone` (deep-copies operator history), `harness.updown_sweep/loop_area`,
+`structure.coarse_grain/coarse_grain_stack`. 14 tests, each able to fail (mutation-checked).
+
+**Found while building them:** thermal noise drew from the global torch RNG, so `durability()`'s
+lockstep twins consumed alternate draws and diverged before any perturbation (max|ΔE| ≈ 0.043
+after 50 ticks at 64×16; exactly 0 with noise off). A1 would have measured RNG skew as
+history. This is fixed: engines given a seed own their generator.
+
+## Predictions registry
+
+| id | block | prediction | status |
+|---|---|---|---|
+| A1 | A | Matched (E, I, T, P) with M from different histories gives futures that diverge beyond the seed-noise baseline | **2/3** (T1, T3 pass; T2 fail): [outcomes](journals/2026-12-03_blockA1_outcomes.md) |
+| A2 | A | Up/down control sweeps do not retrace; loop area is ordered by retention | **1/2** (T4 pass; T5 fail): [outcomes](journals/2026-12-03_blockA2_outcomes.md) |
+| A3 | A | M16 exp_01 as registered 2026-08-14 | **M16 1/4**: a local refractory with no global term runs away and saturates into uniformity; M's geometry is set by tick ~100. Points to a globally conserved refractory budget and to erasure: [outcomes](../milestone16/journals/2026-12-03_exp01_outcomes.md) |
+| H11 | F | Post-transition hubs come disproportionately from the pre-transition low-influence tail | to register |
+
+## Dependencies
+
+- **M16**: the diagnosis; exp_01 runs here as A3.
+- **M13**: identity as complement (`milestone13/core/identity_complement.py`); the coherence reading for Block E.
+- **M14**: orbit quotient (`milestone14/core/quantum_complement.py`).
+- **`studies/landauer_erasure_structure`**: P = A + ξ + Θ, with Θ reinjected as fuel. This is the loop and byproduct idea in embryo (Blocks C and F).
+- **reality-engine v3**, canonical 16-operator pipeline only.
+
+## Honest failures
+
+None yet.
+
+## Forward path
+
+1. Register A1 and A2 (sealed), run them, and run M16 exp_01.
+2. Map Blocks B, C and D in parallel.
+3. Build the Block E model and its reduction test, then E, then F.
+4. Block G whenever Peter opens the conversation.

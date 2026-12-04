@@ -1,6 +1,7 @@
 # Milestone 16: Relational Locality — How Neighbours Come to Cohere
 
 **Status**: active (re-founded 2026-08-14)
+**exp_01** (run 2026-12-03 as M19 Block A3): **1/4**. A purely local refractory runs away, saturates into uniformity, and leaves M's geometry (set by tick ~100) unchanged. Read: web cascades need a global convergence term, i.e. conservation. See [`journals/2026-12-03_exp01_outcomes.md`](journals/2026-12-03_exp01_outcomes.md).
 **Founded**: 2026-08-13
 **Origin**: An empirical dead end in `reality-engine`, reached from the other side.
 
