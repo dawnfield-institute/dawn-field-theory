@@ -48,6 +48,33 @@ Research repos additionally have `.spec/` where code is spec-driven.
 Applies to `experiments/{milestones,sidecars,studies}/`, and to any repo carrying
 experiments (`dawn-models`, `reality-engine`).
 
+### 2.0 Corpus before map — start from what already ran
+
+Every round, exploratory or predictive, starts from the corpus, not from a blank design.
+Before building or running anything:
+
+1. **Search what exists.** Lore (`lore_search`), `experiments/EXPERIMENTS.md`, `THEORY_MAP.md`,
+   `theory/corrections.md`, and the pillar documents (PAC, SEC, RBF, MED) for what has already been
+   run or derived on the question, and what *shape* the theory expects.
+2. **Write the preamble.** A short block at the top of the round's first journal: what exists, what
+   it established, what shape is expected, and **the gap** this round fills.
+3. **Fill the gap, nothing else.** A new run is justified only by the gap. If an earlier run is not
+   rigorous enough, **harden that run** — cite it and improve it — rather than designing a fresh
+   one. Re-running settled ground spends time, compute and attention on a question already answered.
+4. **Say whether the mechanism is local or global** (SEC local, PAC global; §2.9). A local mechanism
+   tested with no global ledger is *expected* to run away or flatten. That outcome is a reading of the
+   mechanism's scope, not evidence against it.
+
+**Each round converges on the previous ones.** A programme whose iterations do not start from the
+last lay of the land diverges: it stops seeing the results it expects because it stopped asking the
+questions its own results pose.
+
+*Earned by* M19 Block A3 / M16 exp_01 (2026-12-03). The round registered "≥ 3 levels and growing",
+which MED's bounded depth (depth ≤ 2 in two 2D planes, so 3 counted dimensionally, and convergent)
+already contradicts. It also tested a purely local refractory with no global term, and read the
+predictable runaway (every cell at its cap, history erased into uniformity) as a failure of the idea.
+Both questions were already answered in the corpus.
+
 ### 2.1 Required structure
 
 ```
@@ -160,7 +187,14 @@ Rules:
 
 ### 2.7 Pre-registration protocol
 
-Standard practice since 2026-06-11. For any experiment intended as evidence:
+**Exploration is the default.** Most rounds are maps: panels, sweeps, renders, "what happens if".
+Their outcomes are written as what the system showed and how it fits what came before, with no
+scores and no thresholds. A formal prediction is a **milestone the programme builds into** once the
+room is mapped (item 8). It is not the goal of every round, and reaching for it early is the most
+common way this work loses ground. Failures are registered and kept, because failures are where this
+programme has always learned the most.
+
+When a round *is* confirmatory, this is the protocol (standard practice since 2026-06-11):
 
 1. **Register before running.** Commit a journal entry stating hypothesis, the four tests
    with quantified thresholds, and what outcome would falsify the claim.
@@ -169,8 +203,9 @@ Standard practice since 2026-06-11. For any experiment intended as evidence:
 3. **Run, then commit outcomes separately**, referencing the pre-registration commit hash.
 4. **Disclose postdiction.** A match found after the fact is labelled postdictive; only
    predictions registered before measurement count as confirmations.
-5. **Kill-sentences stand.** If a milestone declares a condition under which it fails, that
-   condition is honoured when met.
+5. **Registered failure conditions stand, and teach.** If a milestone declares a condition under
+   which its claim fails, that condition is honoured when met, and the outcome says what the failure
+   revealed. A failure is registered, not buried; it is never the end of the line.
 6. **Declare the frame.** State what is being sampled and what expectation it is compared
    against, and whether the two occupy the same scope (§2.9). A registration that does not
    name its frame cannot be checked for the one failure mode replication will not catch.
@@ -187,10 +222,12 @@ Standard practice since 2026-06-11. For any experiment intended as evidence:
    cost; if that cannot be filled, the round is exploration and gets a map, not a threshold.
    *The trigger to watch for is a recent burn:* a milestone just embarrassed by a bad measurement
    is exactly when apparatus gets over-built, because caution feels like the lesson.
-9. **A kill names the next move, never a halt.** A kill sentence binds a **thesis** — a claim about
-   nature — and says what the programme does instead when it fires. A sentence ending in "stop
-   trying" is a gate, not a commitment device. An *instrument* never gets a kill at all; it gets a
-   **domain of validity**, because the question for a tool is not whether it works but where.
+9. **A failure condition names the next move, never a halt.** It binds a **thesis** — a claim
+   about nature — and says what the programme does instead when it is met. A sentence ending in "stop
+   trying" is a gate, not a commitment device. An *instrument* never gets a failure condition at all;
+   it gets a **domain of validity**, because the question for a tool is not whether it works but
+   where. (Older records use a harsher name for this; it is retired, because it assumes nothing is
+   gained from a failure.)
 10. **Measure what the instrument resolves before setting any bar on it.** A threshold below the
     instrument's floor invalidates the round rather than the claim, and a threshold with no prior is
     a coin flip wearing a number. Run the existing runs through a resolution probe and put the
@@ -199,7 +236,7 @@ Standard practice since 2026-06-11. For any experiment intended as evidence:
     own false-positive rate and power are measurable before sealing, and belong in the registration.
 11. **Drive every abort path before sealing.** The paths that declare a run void are the ones a seal
     rests on, and a single happy-path run never reaches them. A void check that crashes instead of
-    reporting, or a kill branch that was never executed, is a kill that will not fire when needed.
+    reporting, or a failure branch that was never executed, is a condition that will not fire when needed.
 
 ### 2.8 Recursive, tautological, circular — three things that look alike
 
@@ -243,7 +280,7 @@ a soft claim gets replaced by a hard one — and the tell is that the survivor h
 to be wrong than the original did.
 
 Worked example. "Gauge couplings carry exactly one power of φ" classified nine constants and
-correctly predicted a held-out case. It was then killed by one line:
+correctly predicted a held-out case. It was then ruled out by one line:
 
     F3/(F4*phi*F10)  ==  (-1 + sqrt(5))/165        same number, zero phi's written
 
@@ -258,7 +295,7 @@ registrations. **A φ-count is a coordinate; field membership is a relation.** I
 claims that survive scrutiny here are the ones stateable without reference to a representation,
 and the ones that die are the ones that quietly depend on one.
 
-When a result survives an attack, ask what it can now be killed by. If the answer is "nothing",
+When a result survives an attack, ask what could now rule it out. If the answer is "nothing",
 the attack did not finish.
 
 Practical consequences:
@@ -290,7 +327,7 @@ The difference between the two frames is then read as a difference in the thing 
 **Replication does not help, and that is the trap.** Frame artifacts are directional and
 perfectly reproducible, so bootstraps, multi-seed runs and independent reruns all *confirm*
 them. Consistency is exactly what a systematic frame error produces. Only a frame control —
-re-run with the scopes matched — can kill one.
+re-run with the scopes matched — can expose one.
 
 Two instances, both caught in 2026-08:
 
@@ -555,7 +592,7 @@ that exception has to un-exclude `.claude` itself before it can re-include `skil
 
 | Skill | Covers |
 |---|---|
-| `dft-experiment` | experiment structure, meta.yaml zones, scoring, pre-registration |
+| `dft-experiment` | corpus first (§2.0), exploring vs predicting, experiment structure, meta.yaml zones, scoring, pre-registration |
 | `dft-repo-gates` | the CI gates and the regeneration order |
 | `dft-lore-sync` | vault sync, and the body-replacement / 8KB-truncation traps |
 | `dft-publish-integrity` | frozen packages, DOIs, which record family to cite |
