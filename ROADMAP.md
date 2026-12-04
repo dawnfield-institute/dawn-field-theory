@@ -77,7 +77,7 @@ denominator of the reflection polynomial (three cases carry the odd-prime half).
 
 ### Milestone R — the trigger is a core detector; the energy scale is still in the wrong slot
 
-65/120 across 29 experiments. **exp_28 (2026-09-05, 0/4, sealed `bf833113`)** ran the
+71/128 across 32 experiments (exp_32 unscored). **exp_28 (2026-09-05, 0/4, sealed `bf833113`)** ran the
 derived severance trigger (exp_15's all-edges overstress) for the first time as a
 *dynamical* step, on reality-engine's v4 particle substrate: `min_j |S_i − S_j| > τ` fires
 only at extrema of the field, and on a structured field the extrema are the collapse cores
@@ -98,9 +98,45 @@ n = 4000), and the failure condition was met as registered: the mapping is retir
 structure beyond gravity at κ = 0.5 with the proxy deciding; the ledger stays as an instrument.
 Unscored, post hoc: at n = 4000, κ = 1 holds more web than gravity alone in every seed (2.8 σ)
 and κ = 2 less; on the proxy, whose pressure range exceeds half its box, the engine never adds.
-**Registrable next: R1b** — κ = 1 at n = 4000 on fresh seeds, the box-to-range ratio declared,
-the proxy retired as a decider for pressure-range questions; then R2, severance on a substrate
-that is now actually bound; the pressure's *form* stays a candidate behind R1b.
+R1b registered that number on fresh seeds as exp_30.
+
+**exp_30 (2026-09-14, 3/4, sealed `a4ab7a68`)** ran R1b: κ = 1 at n = 4000 on seeds {4, 5, 6}, the
+box-to-range ratio declared as a condition (3.0 ≥ 3; the proxy retired), a new arm κ = 1.5 whose
+position was predicted before it ran. **The failure condition is met**: κ = 1 holds 0.851 / 0.572 / 0.793 against
+gravity alone 0.645 / 0.631 / 0.684 — 2/3 seedwise, 0.8 σ. The arm reproduced its mean; the control
+moved (gravity alone 0.65 ± 0.03 on the fresh seeds, 0.44 ± 0.15 on seeds 1–3) — the 2.8 σ was
+gravity's two low seeds. Retired: the mapping as a structure-adder. Kept, and reproduced at every
+seed: the ledger as a bound-maker (KE/|U| ≈ ⅓ at κ = 1; 0.43 at κ = 1.5, exactly where the virial
+arithmetic put it) and the web's survival over the unbounded engine. Descriptive, unscored: the web
+goes where the bounded pressure's net work turns positive, between κ = 1 (−0.8 to −1.4 P₀) and
+κ = 1.5 (+0.2 P₀); over six seeds the ledgered arms sit above gravity in 11/12 pairs at 1.0–1.6 σ,
+and the best-looking arm moved from κ = 1 to κ = 0.5 between seed sets — not chased.
+exp_30's post-mortem then found the test mis-specified (unpaired d > 2 at n = 3 on a paired design;
+unmatched occupancy; a mass draw on the threshold) and exp_31 re-asked the question.
+
+**exp_31 (2026-09-14, 3/4, sealed `b8ff9125`, pushed before any run)** — paired on seed, connectivity at
+fixed occupancy on a count deposit (reality-engine `5f5d690`), six fresh seeds, κ ∈ {0, 0.5, 1, 1.25, ∞}.
+**The ledgered engine at κ = 0.5 adds connectivity to gravity's web**: +0.065 ± 0.015, 6/6, paired t 4.4,
+with contrast, occupancy and void fraction unchanged from gravity's; the legacy percolation lifts
++0.092 (t 6.1, 6/6) at the very budget exp_29 registered — its claim was right and its bar could not
+see it. κ = 1's signature predicted from six seeds held on six others (body up, spine down, contrast
+halved, 6/6 each) and the edge sits between κ = 1 (net pressure work −0.8 to −1.2 P₀) and 1.25 (+0.08
+to +0.15; spine collapsed). T2's spine clause saturated (gravity's densest 5 % already one component
+on three seeds) and failed as registered — a design error of the registration, recorded.
+**Registrable next: R2** — severance on the ledgered substrate at n = 4000, **κ = 0.5** (bound at
+KE/|U| ≈ ½, gravity's web better connected, three steps below the edge), fresh seeds, paired, the
+connectivity statistic and the box-to-range condition carried. The adder question is closed, answered.
+
+**exp_32 (2026-09-15, UNSCORED, sealed `091ddab2`)** — the edge as a number. The sign change of the pressure's
+net work between κ = 1 and 1.25 was put in the ledger's arithmetic (W_p = T − ΔE_SEC; the edge is where the
+compression ratio E_SEC(end)/T crosses 1) and a scaling argument said it cannot depend on the couplings — the
+pair coupling cancels **exactly** (bit-identical runs at half Ξ/φ; reality-engine spec R4′). Registered on
+fresh seeds: a fine sweep, gravity arms, a size arm. The sealed identity gate was set below the integrator's
+documented truncation and fired on 29/36 runs: unscored, my error. Unofficially: a single sign change on
+every seed at κ_c ≈ 1.17 (seed spread ~0.1); gravity leaves it in place 12/12 across g 0.75–3.0; one seed's
+edge is a step higher at n = 8000. **Registrable next: exp_32b** with the gate at the documented floor and
+κ_c reported with its spread; **R2's form is open** — the local-edge severance trigger's design pass showed
+whole-particle severance cascades and amputates the remnant (reality-engine POC-13).
 
 exp_24 replaced `E_Planck · φ^(−d)` with **`α(d)² · m_mediator`** (EM scale at 11.4 ppm of
 the Rydberg). The 2026-08-27 propagation showed it fixes **two** of its six named failures,
