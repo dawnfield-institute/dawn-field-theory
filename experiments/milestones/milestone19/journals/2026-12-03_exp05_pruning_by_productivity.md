@@ -91,3 +91,11 @@ unpruned genealogy.
   following the reinjected energy itself, are the next readings.
 - **A1 under pruning.** If memory is now selected by what it projects, a swapped past should matter more,
   or differently. This revisits T2.
+
+## Reading (Peter Groom, same day)
+
+Consistent re-pruning is the mechanism. Gradient descent uses the same one while holding an *engineered*
+convergence: the loss, and everything that makes the model work, supply it from many places. Such an
+optimizer brute-forces the confluent byproduct, coherence or entropy reduction. Founding document §16.1
+already lists gradient descent as the case where the filter is explicit. In the engine the filter is
+emergent instead: productivity judged against the field's own mean.
