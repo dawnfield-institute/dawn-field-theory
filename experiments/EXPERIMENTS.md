@@ -17,7 +17,7 @@ Currently being worked.
 | [`milestone18`](milestones/milestone18/) | milestones | Milestone 18: The Non-Crystallographic Completion | 56/77 |
 | [`milestone19`](milestones/milestone19/) | milestones | Milestone 19: Structural Memory — the Thread Model | 3/5 |
 | [`midnight`](sidecars/midnight/) | sidecars | Midnight: Observational Frontiers of Dawn Field Theory | 22/32 |
-| [`milestone-r`](sidecars/milestone-r/) | sidecars | Milestone R: Radiation as Ledger Severance | 65/120 |
+| [`milestone-r`](sidecars/milestone-r/) | sidecars | Milestone R: Radiation as Ledger Severance | 75/132 |
 | [`ade_cascade`](studies/ade_cascade/) | studies | ADE Cascade: Re-founding Turbulence on Milestone Machinery | — |
 | [`algebra_geometry_interface`](studies/algebra_geometry_interface/) | studies | Algebra-Geometry Interface: RQM ↔ Ruliad Validation | — |
 | [`confluent_identity`](studies/confluent_identity/) | studies | Confluent Identity -- Phases 1-29: Formation through Falsification | — |
