@@ -106,6 +106,7 @@ history. This is fixed: engines given a seed own their generator.
 | 09 | **The potential of pruned lineages, returned.** Returning erased memory as potential (new imbalance) where the lineage was pruned bounds concentration (top 1% holds 11%, steady, against 25% and climbing), keeps 2.3× the memory, and makes the structure robust (hub lesion costs a quarter as much). Spreading it through the PAC tree concentrates further: a neighbourhood spread feeds the nearest winners. The shock (noise ×4) did not bite: an instrument limit | [pruning return](journals/2026-12-07_exp09_pruning_return.md) |
 | 10 | **Hierarchical return** (cell → 4×4 → 16×16 → field, 1/φ per scope): gentler washing than proximity but no better than the plain local return; the return wants to stay where the difference is. A present-swap shock bites: concentrated fields are rigid (keep shape, lose least mass), distributed fields are plastic (lose mass, re-form and re-concentrate). Parent correlation at matched distance: null at the cell level | [hierarchical return](journals/2026-12-07_exp10_hierarchical_return.md) |
 | 11 | No engine change. Over 3000 ticks the concentrated baseline is not stable (keeps consolidating, drifts); the potential-return field is stationary. After a new present the baseline's large-scale structure erodes (×0.71, all seeds below the potential field), the potential-return field lets go of memory and rebuilds (×0.94). The emergent-scope nudge test was confounded: the field's sign domains percolate | [emergent scopes](journals/2026-12-07_exp11_emergent_scopes.md) |
+| 12–14 | **exp_13: the concentrated field ratchets.** One new present erodes its structure to ×0.73 and it plateaus; a second takes another quarter (×0.57 of its twin, all seeds). The potential-return field absorbs both (×0.95 of its twin after two). exp_12: paired nudge on emergent M clusters, no relational channel (exp_11's lead was the percolation confound). exp_14: the potential return on deactualization and the M cap changes little; pruning carries ~all erasure flux | [scopes, erosion, erasure](journals/2026-12-07_exp12_14_scopes_erosion_erasure.md) |
 
 ## Registered failure conditions met, and what they taught
 
@@ -117,10 +118,10 @@ history. This is fixed: engines given a seed own their generator.
 
 ## Forward path
 
-1. The paired-nudge scope test on non-percolating emergent scopes (M clusters, persistent patches): the same
-   cluster's response to a nudge inside against an equidistant nudge outside.
-2. The erosion, longer (to 10 000 ticks), and a second shock after the potential-return field rebuilds.
-3. Potential-form return on the other erasure channels (deactualization, the M cap): a law, not an outcome.
+1. More presents: five successive swaps. Does the concentrated field's structure fall geometrically (about ×0.75
+   per regime) while the potential field holds?
+2. The SCBF bridge (Peter: "next gen SCBF"), a conversation first.
+3. The quantum question at block level, with collapse-sized nudges on longer windows.
 4. Coherence versus early lead (the rich-get-richer null); H11 in engine variables; rate × horizon; filaments.
 5. Blocks B, C, D maps; the Block E model and its reduction test, then F.
 6. Block G whenever Peter opens the conversation.
