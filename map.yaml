@@ -2862,6 +2862,7 @@ dawn-field-theory/
           2026-12-07_exp06_pruning_map.md
           2026-12-07_exp07_horizon.md
           2026-12-07_exp08_hotspot_lesion.md
+          2026-12-07_exp09_pruning_return.md
         results/
           exp_00_instrument_floors_20261202_231050.json
           exp_00b_sweep_floor_20261202_231542.json
@@ -2881,6 +2882,8 @@ dawn-field-theory/
           exp_07_horizon_log_20261207_95153.png
           exp_08_hotspot_lesion_20261207_113241.json
           exp_08_hotspot_lesion_20261207_113241.png
+          exp_09_pruning_return_20261207_120810.json
+          exp_09_pruning_return_20261207_120810.png
         scripts/
           .gitkeep
           exp_00_instrument_floors.py
@@ -2895,6 +2898,7 @@ dawn-field-theory/
           exp_06b_mesoscale.py
           exp_07_horizon_log.py
           exp_08_hotspot_lesion.py
+          exp_09_pruning_return.py
       milestone2/
         README.md
         meta.yaml
