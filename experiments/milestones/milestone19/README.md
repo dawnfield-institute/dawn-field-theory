@@ -93,13 +93,30 @@ history. This is fixed: engines given a seed own their generator.
 - **`studies/landauer_erasure_structure`**: P = A + ξ + Θ, with Θ reinjected as fuel. This is the loop and byproduct idea in embryo (Blocks C and F).
 - **reality-engine v3**, canonical 16-operator pipeline only.
 
-## Honest failures
+## Explorations (maps, not scored)
 
-None yet.
+| exp | what it showed | journal |
+|---|---|---|
+| 03 | A swapped present sediments into memory, toward the donor history's M | [present sediments](journals/2026-12-03_exp03_present_sediments.md) |
+| 04 | A global suppression budget makes firing coherent and history faithful; M does not move | [global budget](journals/2026-12-03_exp04_global_budget_refractory.md) |
+| 05 | **Pruning by productivity** (a collapse's effect must project forward or be erased) gives M geometry; the earlier noise was unpruned genealogy | [pruning](journals/2026-12-03_exp05_pruning_by_productivity.md) |
+| 06, 06b | Two scales: meso-scale structure peaks at rate 2.5, cell scale at rate 10 | [pruning map](journals/2026-12-07_exp06_pruning_map.md) |
+| 07 | Horizon is a second dial: structure peaks at horizon 2; horizon 3 concentrates M (top 1% holds 24%) with no hub rule | [horizon](journals/2026-12-07_exp07_horizon.md) |
+| 08 | The horizon-3 hubs persist and consolidate; erasing them removes 63% of large-scale structure (the same mass erased diffusely costs ~nothing), and the damage grows forward. In the unpruned control the top cells are stores, not supports | [hotspot lesion](journals/2026-12-07_exp08_hotspot_lesion.md) |
+
+## Registered failure conditions met, and what they taught
+
+- **A1 T2**: past and present are comparable in effect, with different time profiles. Memory is a boundary
+  condition on collapse, not a replacement for it.
+- **A2 T5**: loop size does not track retention.
+- **A3 (M16 exp_01)**: a local refractory runs away; cascades need a global convergence term. That led to the
+  global budget (exp_04) and to pruning (exp_05).
 
 ## Forward path
 
-1. Register A1 and A2 (sealed), run them, and run M16 exp_01.
-2. Map Blocks B, C and D in parallel.
-3. Build the Block E model and its reduction test, then E, then F.
-4. Block G whenever Peter opens the conversation.
+1. Coherence versus early lead: run the rich-get-richer null on the engine against the hubs the dynamics
+   choose (exp_08's open question; Block E's null brought forward).
+2. Where hubs come from (H11 in the engine's variables): do productive cells become massive ones?
+3. Rate × horizon jointly; filaments (what links productive regions across distance).
+4. Blocks B, C, D maps; the Block E model and its reduction test, then F.
+5. Block G whenever Peter opens the conversation.
