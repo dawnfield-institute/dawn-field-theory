@@ -110,11 +110,14 @@ It does show that under pruning a single block-sized collapse reaches the whole 
 where the unpruned engine keeps it local. That is a butterfly effect of the right size. Its spread is metric (a
 front), so it is not the nonlocal channel the quantum speculation needs.
 
+> **Correction (same day, exp_18, `2026-12-07_exp17_18_floor_and_front.md`):** there is no front. Arrival times are
+> flat from 10 to 140 cells. Pruning makes the field chaotic, and the field's global terms (including the pruning
+> law's own mean) seed a difference in every cell at once, which then grows locally. The memory hubs do not carry
+> it. The conclusion stands that this carries no relational structure.
+
 ## Where this points
 
-- **Why does the front speed up under pruning?** The memory hubs couple through RBF, gravity and fusion; a
-  concentrated memory field may act as a fast medium. Measure front arrival time against the M field along the
-  path. This is the thread from the block test worth pulling.
+- **Why does the front speed up under pruning?** (Answered in exp_18: there is no front; see the correction above.)
 - **Concentration convergence under repeated regimes** (both toward a top-1% share of about 0.2): is that a
   regime-independent attractor?
 - **The SCBF bridge.** Groundwork read of dawn-models for a conversation (not filed here). The useful
