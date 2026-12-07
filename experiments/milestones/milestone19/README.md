@@ -108,6 +108,8 @@ history. This is fixed: engines given a seed own their generator.
 | 11 | No engine change. Over 3000 ticks the concentrated baseline is not stable (keeps consolidating, drifts); the potential-return field is stationary. After a new present the baseline's large-scale structure erodes (×0.71, all seeds below the potential field), the potential-return field lets go of memory and rebuilds (×0.94). The emergent-scope nudge test was confounded: the field's sign domains percolate | [emergent scopes](journals/2026-12-07_exp11_emergent_scopes.md) |
 | 12–14 | **exp_13: the concentrated field ratchets.** One new present erodes its structure to ×0.73 and it plateaus; a second takes another quarter (×0.57 of its twin, all seeds). The potential-return field absorbs both (×0.95 of its twin after two). exp_12: paired nudge on emergent M clusters, no relational channel (exp_11's lead was the percolation confound). exp_14: the potential return on deactualization and the M cap changes little; pruning carries ~all erasure flux | [scopes, erosion, erasure](journals/2026-12-07_exp12_14_scopes_erosion_erasure.md) |
 
+| 15–16 | **exp_15: the ratchet has a floor.** Five new presents: the baseline loses a quarter to each of the first two, then settles near half its twin's structure (×0.48), not geometric. The potential-return field holds through all five (×1.00–1.13), though it forgets its old memory as fast. It keeps the capacity to re-form, not its contents. exp_16: no relational channel at block level (response follows distance, not kinship). Under pruning a block-sized collapse reaches the whole field within ~1000 ticks, where the unpruned engine keeps it local | [presents and blocks](journals/2026-12-07_exp15_16_presents_and_blocks.md) |
+
 ## Registered failure conditions met, and what they taught
 
 - **A1 T2**: past and present are comparable in effect, with different time profiles. Memory is a boundary
@@ -118,10 +120,9 @@ history. This is fixed: engines given a seed own their generator.
 
 ## Forward path
 
-1. More presents: five successive swaps. Does the concentrated field's structure fall geometrically (about ×0.75
-   per regime) while the potential field holds?
-2. The SCBF bridge (Peter: "next gen SCBF"), a conversation first.
-3. The quantum question at block level, with collapse-sized nudges on longer windows.
+1. Why pruning speeds the disturbance front (exp_16): front arrival time against the M field along the path.
+2. The SCBF bridge (Peter: "next gen SCBF"), a conversation first (dawn-models groundwork read 2026-12-07).
+3. Concentration converging under repeated regimes (both arms toward a top-1% share of about 0.2, exp_15).
 4. Coherence versus early lead (the rich-get-richer null); H11 in engine variables; rate × horizon; filaments.
 5. Blocks B, C, D maps; the Block E model and its reduction test, then F.
 6. Block G whenever Peter opens the conversation.
