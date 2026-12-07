@@ -105,6 +105,7 @@ history. This is fixed: engines given a seed own their generator.
 | 08 | The horizon-3 hubs persist and consolidate; erasing them removes 63% of large-scale structure (the same mass erased diffusely costs ~nothing), and the damage grows forward. In the unpruned control the top cells are stores, not supports | [hotspot lesion](journals/2026-12-07_exp08_hotspot_lesion.md) |
 | 09 | **The potential of pruned lineages, returned.** Returning erased memory as potential (new imbalance) where the lineage was pruned bounds concentration (top 1% holds 11%, steady, against 25% and climbing), keeps 2.3× the memory, and makes the structure robust (hub lesion costs a quarter as much). Spreading it through the PAC tree concentrates further: a neighbourhood spread feeds the nearest winners. The shock (noise ×4) did not bite: an instrument limit | [pruning return](journals/2026-12-07_exp09_pruning_return.md) |
 | 10 | **Hierarchical return** (cell → 4×4 → 16×16 → field, 1/φ per scope): gentler washing than proximity but no better than the plain local return; the return wants to stay where the difference is. A present-swap shock bites: concentrated fields are rigid (keep shape, lose least mass), distributed fields are plastic (lose mass, re-form and re-concentrate). Parent correlation at matched distance: null at the cell level | [hierarchical return](journals/2026-12-07_exp10_hierarchical_return.md) |
+| 11 | No engine change. Over 3000 ticks the concentrated baseline is not stable (keeps consolidating, drifts); the potential-return field is stationary. After a new present the baseline's large-scale structure erodes (×0.71, all seeds below the potential field), the potential-return field lets go of memory and rebuilds (×0.94). The emergent-scope nudge test was confounded: the field's sign domains percolate | [emergent scopes](journals/2026-12-07_exp11_emergent_scopes.md) |
 
 ## Registered failure conditions met, and what they taught
 
@@ -116,12 +117,13 @@ history. This is fixed: engines given a seed own their generator.
 
 ## Forward path
 
-1. Fit after the shock: does the shocked field move toward the donor history's memory (exp_03's instrument), and
-   over longer runs does rigidity become extinction?
-2. Parent correlation at block level, with a nudge that tips collapses (the quantum speculation, looked for at
-   the right level).
-3. A global gate on the amount returned (a field-wide budget), with placement kept local.
-4. Potential-form return on the other erasure channels (deactualization, the M cap).
-5. Coherence versus early lead (the rich-get-richer null); H11 in engine variables; rate × horizon; filaments.
-6. Blocks B, C, D maps; the Block E model and its reduction test, then F.
-7. Block G whenever Peter opens the conversation.
+1. The paired-nudge scope test on non-percolating emergent scopes (M clusters, persistent patches): the same
+   cluster's response to a nudge inside against an equidistant nudge outside.
+2. The erosion, longer (to 10 000 ticks), and a second shock after the potential-return field rebuilds.
+3. Potential-form return on the other erasure channels (deactualization, the M cap): a law, not an outcome.
+4. Coherence versus early lead (the rich-get-richer null); H11 in engine variables; rate × horizon; filaments.
+5. Blocks B, C, D maps; the Block E model and its reduction test, then F.
+6. Block G whenever Peter opens the conversation.
+
+Method (2026-12-07): implement laws, measure structure; global means one conserved quantity, not a bigger
+neighbourhood ([exp_11 preamble](journals/2026-12-07_exp11_emergent_scopes.md)).
