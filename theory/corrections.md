@@ -17,6 +17,8 @@ This document is a living registry of discovered misconceptions, curve-fitting a
 4. [PACSeries v0.3 Verification Pass](#4-pacseries-v03-verification-pass-july-2026)
 5. [Turbulence/Cascade Stack Audit](#5-turbulencecascade-stack-audit-july-2026)
 6. [P1 Frame Correction — Milestone 18](#6-p1-frame-correction--milestone-18-september-2026)
+7. [The "Ξ is the optimal operating point" Reading — Retracted](#7-the-ξ-is-the-optimal-operating-point-reading--retracted-september-2026)
+8. [The P/A Calculation, v2 — and Three Bugs in Its Lineage](#8-the-pa-calculation-v2--and-three-bugs-in-its-lineage-december-2026)
 
 ---
 
@@ -574,3 +576,47 @@ until 2026-09-05. A retracted claim was cited as fact for twenty days.
 
 The separate Ξ_analytic (γ + ln φ) vs Ξ_Fib (1 + π/55) reconciliation drafted 2026-09-01
 (`core_workspace/xi_fork_memo.md`) is a distinct correction awaiting its own call.
+
+---
+
+## 8. The P/A Calculation, v2 — and Three Bugs in Its Lineage (December 2026)
+
+### Context
+
+Peter (2026-12-07, M19): "we made that calc a long time ago, we do well when we treat our math like software". The P/A
+ratio behind the CA Ξ result (section 2) was audited as code. v2 is now a library function: `fracton.balance`
+(fracton 2.2.0, spec `fracton/.spec/balance.spec.md`). It uses the weight-free information split H(next) =
+H(next | context) + I(context ; next), with P = H(next | context), A = I(context ; next), and P + A = H(next) by
+identity. v1 is kept frozen and runnable as `fracton.balance.legacy.pa_ratio_v1` and reproduces the published
+numbers (Rule 110: 1.0579).
+
+### Bugs found in the lineage
+
+1. **The essay's cell-count definition is degenerate.** In `theory/essays/observation_dependency_pac_measurement_unified.md`
+   §7.2, P = cells that could change and A = cells that did change. For a deterministic CA these are the same set,
+   so P/A ≡ 1 for every rule. The 1.05787 the essay reports came from the hand-weighted v1 embedding, not from this
+   definition. In v2 terms, this is the scope degeneracy: observed at the rule's own neighbourhood, P = 0 for every
+   deterministic rule (measured: max |P| = 2e-16 over all 88 inequivalent ECA, CA exp_14).
+2. **Milestone 1 exp_30 reported documented values as measured.** Its import path pointed at
+   `experiments/milestones/cellular_automata_pac_attractors` (moved to `studies/` in the August 2026 reorganization),
+   and it called `ElementaryCA.run`, which does not exist. Both failures fell back silently to the hard-coded
+   1.05787. Fixed 2026-12-07 to fail loudly; it does not compute the value.
+3. **There were at least six divergent v1 formulas** (study exp_09/10/11/12/13, M1 exp_30, M3 exp_30). exp_12's
+   random arm used a different A from its Class IV arm. The study's `SYNTHESIS.md` claim that Ξ "is NOT an artifact
+   of embedding metrics" contradicts exp_13; a dated note now points here.
+
+### What v2 shows on cellular automata (CA exp_14, a map)
+
+At scope 0 (each cell's own past), fixed-point rules sit at b = −1 and the chaotic rules at b ≈ +1. So do pure shift
+rules (170, 15, 43): they are perfectly ordered, but a cell's own past does not predict its next state when the
+pattern moves. Class IV (110: +0.975; 54: +0.705; 41: +0.81; 106: +1.0) sits toward the chaotic end among them. A
+label-free damage-spreading axis separates order from chaos, and scope-0 b does not track it. The balance an
+observer reads depends on the observer's scope, which is the observation-dependency thesis made exact. No scope
+tried so far places Class IV at a boundary.
+
+### Recommended language
+
+"The P/A balance is scope-dependent. v1's 1.0579 for Rule 110 is a property of its hand-weighted embedding. v2
+(weight-free) maps the 88 ECA by scope; at the own-cell scope it separates stationary from moving dynamics, not
+order from chaos."
+

@@ -5,6 +5,10 @@
 **Updated**: January 19, 2026  
 **Preregistration**: [CA.md](../../../CA.md)
 
+> **2026-12-07:** the 1.057 clustering is metric-dependent (exp_13; `theory/corrections.md` §2, §8). The P/A calc
+> now has a weight-free v2 in `fracton.balance`; exp_14 maps all 88 inequivalent ECA with it
+> ([journal](journals/2026-12-07_exp14_xi_calc_v2.md)). This README's findings below are kept as written.
+
 ---
 
 ## Major Finding: The Conditional Attractor Hypothesis (CAH)
