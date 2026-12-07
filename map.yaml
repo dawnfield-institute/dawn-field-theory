@@ -2867,6 +2867,7 @@ dawn-field-theory/
           2026-12-07_exp11_emergent_scopes.md
           2026-12-07_exp12_14_scopes_erosion_erasure.md
           2026-12-07_exp15_16_presents_and_blocks.md
+          2026-12-07_exp17_18_floor_and_front.md
         results/
           exp_00_instrument_floors_20261202_231050.json
           exp_00b_sweep_floor_20261202_231542.json
@@ -2896,6 +2897,8 @@ dawn-field-theory/
           exp_14_erasure_channels_20261207_141239.json
           exp_15_successive_presents_20261207_155014.json
           exp_16_block_relational_20261207_154913.json
+          exp_17_floor_core_20261207_163135.json
+          exp_18_front_paths_20261207_163747.json
         scripts/
           .gitkeep
           exp_00_instrument_floors.py
@@ -2918,6 +2921,8 @@ dawn-field-theory/
           exp_14_erasure_channels.py
           exp_15_successive_presents.py
           exp_16_block_relational.py
+          exp_17_floor_core.py
+          exp_18_front_paths.py
       milestone2/
         README.md
         meta.yaml
