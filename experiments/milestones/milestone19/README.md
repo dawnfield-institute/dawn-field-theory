@@ -112,6 +112,7 @@ history. This is fixed: engines given a seed own their generator.
 | 17–18 | **exp_17: the floor is the present, not a core.** Fields from one start driven through different regimes barely share structure (0.06), while different starts driven through the same regimes converge (0.45, top-10% overlap 0.57). The baseline writes the present only at fine scale; the potential field writes it at every scale, which is why its large-scale structure holds. **exp_18: no front, no memory medium.** Pruning makes the field chaotic (a small difference grows everywhere, e-fold ~100 ticks). Global terms seed every cell at once, including the pruning law's own mean (freezing it delays the spread; RE #21). Hubs, long-range forces and path memory do not carry it. Corrects exp_16's "front" | [floor and front](journals/2026-12-07_exp17_18_floor_and_front.md) |
 | 19 | **Map: rate × return form.** Sensitivity is a switch: any pruning (rate 0.5–25, both forms) makes a small difference grow at ~0.011/tick against 0.0014 unpruned, though erasure flux varies sixty-fold. Post-shift resilience has three regions: low rates gain from new presents (×1.1–1.2, both forms), rate 2.5 is where the return form decides (×0.58 vs ×1.09), high rates lose either way. The regions line up with concentration (gainers ≤ 0.11 top-1% share, losers ≥ 0.17). exp_18's "potential field more chaotic" does not hold up as a growth rate | [rate map](journals/2026-12-07_exp19_rate_map.md) |
 | 20 | **Balance map.** The regions sit either side of I ≈ E: every field that gains from new presents has mean\|I\|/mean\|E\| 0.97–0.997, every pruned field that loses 1.006–1.047 (RBF's frozen side); at rate 2.5 the two return forms straddle 1. Resilient fields keep the most live imbalance and collapse 2–3× as often; losing fields hold unworked potential. All quantities co-vary with rate here (\|ρ\| ≈ 0.7–0.8), so they are not yet separated | [balance map](journals/2026-12-07_exp20_balance_map.md) |
+| 21 | **Balance v2 on the engine** (`fracton.balance`, weight-free P = H(next\|context), A = I(context;next)). All fields well on the determined side (b −0.70 to −0.85). The gainers are the more determined (−0.80 to −0.85), the losers carry more unresolved potential per tick (−0.70 to −0.75), and the potential return makes the field more determined at every rate. Scope barely matters at lag 1. Same rate confound as exp_20, and not yet separated from the global dt clock | [balance v2 engine](journals/2026-12-07_exp21_balance_v2_engine.md) |
 
 ## Registered failure conditions met, and what they taught
 
@@ -123,14 +124,15 @@ history. This is fixed: engines given a seed own their generator.
 
 ## Forward path
 
-1. Mapping (exp_19–20): separate balance, collapse rate and concentration at fixed rate; balance over time after a
-   new present; the low-rate region; what sets the growth rate, given that erasure flux does not.
-2. The SCBF bridge (Peter: "next gen SCBF"), a conversation first (dawn-models groundwork read 2026-12-07).
-3. Concentration converging under repeated regimes (exp_15); the imprint by recency (exp_17); what seeds the field
+1. Mapping (exp_19–21): separate balance, collapse rate and concentration at fixed rate (horizon); v2 at longer lags and
+   matched physical time (clear of the dt clock); balance over time after a new present; the low-rate region.
+2. The P/A calc (CA exp_14, fracton.balance): intermediate observer scopes and co-moving frames (v2.1).
+3. The SCBF bridge (Peter: "next gen SCBF"), a conversation first (dawn-models groundwork read 2026-12-07).
+4. Concentration converging under repeated regimes (exp_15); the imprint by recency (exp_17); what seeds the field
    at tick 10 (exp_18, float64).
-4. Coherence versus early lead (the rich-get-richer null); H11 in engine variables; rate × horizon; filaments.
-5. Blocks B, C, D maps; the Block E model and its reduction test, then F.
-6. Block G whenever Peter opens the conversation.
+5. Coherence versus early lead (the rich-get-richer null); H11 in engine variables; rate × horizon; filaments.
+6. Blocks B, C, D maps; the Block E model and its reduction test, then F.
+7. Block G whenever Peter opens the conversation.
 
 Method (2026-12-07): implement laws, measure structure; global means one conserved quantity, not a bigger
 neighbourhood ([exp_11 preamble](journals/2026-12-07_exp11_emergent_scopes.md)).

@@ -72,9 +72,10 @@ try:
     print(f"\n✓ Imported from: {CA_PAC_PATH}")
     actual_code_available = True
 except ImportError as e:
-    print(f"\n⚠ Could not import CA PAC code: {e}")
-    print("  Using documented results instead")
-    actual_code_available = False
+    # 2026-12-07: no silent fallback. This used to print the documented 1.05787 as if measured (STANDARDS
+    # silent-failure rule). The measured value is metric-dependent: see the CA study's exp_13 and exp_14 and
+    # theory/corrections.md.
+    raise SystemExit(f"Could not import CA PAC code from {CA_PAC_PATH}: {e}")
 
 # ============================================================================
 # RULE 110 XI MATCHING
@@ -97,13 +98,7 @@ if actual_code_available:
         pa_ratio = conservation.compute_conservation_ratio(state)
         print(f"\nRule 110 P/A ratio: {pa_ratio:.5f}")
     except Exception as e:
-        print(f"  Simulation error: {e}")
-        # Use documented results
-        pa_ratio = 1.05787
-else:
-    # Documented results from exp_07_definitive
-    print("\nUsing documented results from CA PAC experiments:")
-    pa_ratio = 1.05787  # Rule 110 measured P/A ratio
+        raise SystemExit(f"Rule 110 simulation failed: {e}")  # 2026-12-07: no documented-value fallback
 
 # Theoretical Xi
 theoretical_xi = 1 + np.pi / 55  # 1.0571...

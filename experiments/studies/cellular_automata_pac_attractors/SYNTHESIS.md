@@ -4,6 +4,12 @@
 **Status**: ✅ **STATISTICALLY VALIDATED**  
 **Version**: 2.1.0
 
+> **Note (2026-12-07):** the claim below that Ξ "is NOT an artifact of embedding metrics" is contradicted by this
+> study's own exp_13 (alternative embeddings: Class IV means 0.998–12.26 by embedding, verdict "LIKELY ARTIFACT").
+> See `theory/corrections.md` sections 2 and 8. The P/A calc now has a weight-free v2 (`fracton.balance`); its map
+> across all 88 inequivalent ECA is exp_14 (`journals/2026-12-07_exp14_xi_calc_v2.md`). This document is kept as
+> written; the note records what changed.
+
 ---
 
 ## The Conditional Attractor Hypothesis (CAH)
