@@ -103,6 +103,7 @@ history. This is fixed: engines given a seed own their generator.
 | 06, 06b | Two scales: meso-scale structure peaks at rate 2.5, cell scale at rate 10 | [pruning map](journals/2026-12-07_exp06_pruning_map.md) |
 | 07 | Horizon is a second dial: structure peaks at horizon 2; horizon 3 concentrates M (top 1% holds 24%) with no hub rule | [horizon](journals/2026-12-07_exp07_horizon.md) |
 | 08 | The horizon-3 hubs persist and consolidate; erasing them removes 63% of large-scale structure (the same mass erased diffusely costs ~nothing), and the damage grows forward. In the unpruned control the top cells are stores, not supports | [hotspot lesion](journals/2026-12-07_exp08_hotspot_lesion.md) |
+| 09 | **The potential of pruned lineages, returned.** Returning erased memory as potential (new imbalance) where the lineage was pruned bounds concentration (top 1% holds 11%, steady, against 25% and climbing), keeps 2.3× the memory, and makes the structure robust (hub lesion costs a quarter as much). Spreading it through the PAC tree concentrates further: a neighbourhood spread feeds the nearest winners. The shock (noise ×4) did not bite: an instrument limit | [pruning return](journals/2026-12-07_exp09_pruning_return.md) |
 
 ## Registered failure conditions met, and what they taught
 
@@ -114,9 +115,12 @@ history. This is fixed: engines given a seed own their generator.
 
 ## Forward path
 
-1. Coherence versus early lead: run the rich-get-richer null on the engine against the hubs the dynamics
-   choose (exp_08's open question; Block E's null brought forward).
-2. Where hubs come from (H11 in the engine's variables): do productive cells become massive ones?
-3. Rate × horizon jointly; filaments (what links productive regions across distance).
-4. Blocks B, C, D maps; the Block E model and its reduction test, then F.
-5. Block G whenever Peter opens the conversation.
+1. A genuinely global return: pruned potential to a field-wide pool, distributed uniformly or by coupling to the
+   whole (confluent identity), not by proximity (exp_09).
+2. A shock that bites (temperature step or re-seeded E/I pattern): does the concentrated field go extinct where
+   the potential-return field adapts?
+3. Potential-form return on the other erasure channels (deactualization, the M cap).
+4. Coherence versus early lead (the rich-get-richer null); H11 in the engine's variables; rate × horizon;
+   filaments.
+5. Blocks B, C, D maps; the Block E model and its reduction test, then F.
+6. Block G whenever Peter opens the conversation.
