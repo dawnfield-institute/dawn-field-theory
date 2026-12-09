@@ -8,6 +8,10 @@
 > **2026-12-07:** the 1.057 clustering is metric-dependent (exp_13; `theory/corrections.md` §2, §8). The P/A calc
 > now has a weight-free v2 in `fracton.balance`; exp_14 maps all 88 inequivalent ECA with it
 > ([journal](journals/2026-12-07_exp14_xi_calc_v2.md)). This README's findings below are kept as written.
+>
+> **2026-12-09:** exp_15 reads the balance as a curve over observers (own-history depth, one-sided stencils, moving
+> frames; fracton.balance 2.1.0). 110, 41 and 54 resolve slowly over many steps where order resolves at once and
+> chaos never does; a few class 2 rules share a shorter form of that shape ([journal](journals/2026-12-09_exp15_balance_curves.md)).
 
 ---
 
