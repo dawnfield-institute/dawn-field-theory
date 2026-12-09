@@ -3987,6 +3987,7 @@ dawn-field-theory/
           2025-12-20_experiment_setup.md
           2025-12-20_synthesis_and_dynamics.md
           2026-12-07_exp14_xi_calc_v2.md
+          2026-12-09_exp15_balance_curves.md
         results/
           exp_01_baseline_20251220_90456.json
           exp_01_baseline_20251220_90518.json
@@ -4005,6 +4006,8 @@ dawn-field-theory/
           exp_12_random_baseline_20260106_123751.json
           exp_13_alternative_embeddings_20260106_123740.json
           exp_14_xi_calc_v2_20261207_185409.json
+          exp_15_balance_curves_20261209_95813.json
+          exp_15_balance_curves_20261209_100009.json
         scripts/
           exp_01_baseline_ca.py
           exp_02_full_sweep.py
@@ -4019,6 +4022,7 @@ dawn-field-theory/
           exp_12_xi_random_baseline.py
           exp_13_alternative_embeddings.py
           exp_14_xi_calc_v2.py
+          exp_15_balance_curves.py
       confluent_identity/
         README.md
         VAULT_SYNC_PENDING.md
